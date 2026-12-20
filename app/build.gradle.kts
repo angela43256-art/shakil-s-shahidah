@@ -1,16 +1,17 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.plugin.compose")
 }
 
 android {
-    namespace = "com.shakil.shahidah"
-    compileSdk = 34
+    namespace = "com.example.app"
+    compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.shakil.shahidah"
+        applicationId = "com.example.app"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
     }
@@ -29,10 +30,10 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+
     buildFeatures {
         compose = true
     }
-
 }
 
 dependencies {
